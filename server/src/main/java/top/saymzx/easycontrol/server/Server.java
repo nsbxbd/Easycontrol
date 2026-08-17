@@ -1,4 +1,10 @@
 /*
+ * 本文件基于 Easycontrol 项目修改，遵循 GPLv3 协议
+ * 修改日期：2026-08-17
+ * 原始项目：https://github.com/mingzhixian/Easycontrol
+ */
+
+/*
  * 本项目大量借鉴学习了开源投屏软件：Scrcpy，在此对该项目表示感谢
  */
 package top.saymzx.easycontrol.server;

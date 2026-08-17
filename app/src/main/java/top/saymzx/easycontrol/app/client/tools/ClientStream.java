@@ -1,3 +1,9 @@
+/*
+ * 本文件基于 Easycontrol 项目修改，遵循 GPLv3 协议
+ * 修改日期：2026-08-17
+ * 原始项目：https://github.com/mingzhixian/Easycontrol
+ */
+
 package top.saymzx.easycontrol.app.client.tools;
 
 import android.content.Context;
